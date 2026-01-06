@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="magic-text-svg">
+    <!-- Document -->
+    <rect x="15" y="10" width="70" height="80" rx="5" fill="#FFFFFF" stroke="#D0D0D0" stroke-width="2"/>
+    <line x1="25" y1="25" x2="75" y2="25" stroke="#E8E8E8" stroke-width="4" stroke-linecap="round"/>
+    <line x1="25" y1="40" x2="75" y2="40" stroke="#E8E8E8" stroke-width="4" stroke-linecap="round"/>
+    <line x1="25" y1="55" x2="60" y2="55" stroke="#E8E8E8" stroke-width="4" stroke-linecap="round"/>
+    <line x1="25" y1="70" x2="50" y2="70" stroke="#E8E8E8" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Sparkles with classes for animation -->
+    <g class="sparkle-group">
+        <path class="sparkle-1" d="M70 50 L72 45 L74 50 L79 52 L74 54 L72 59 L70 54 L65 52 Z" fill="#FFD700"/>
+        <path class="sparkle-2" d="M80 20 L81 17 L82 20 L85 21 L82 22 L81 25 L80 22 L77 21 Z" fill="#FFD700" opacity="0.9"/>
+        <path class="sparkle-3" d="M20 80 L21 77 L22 80 L25 81 L22 82 L21 85 L20 82 L17 81 Z" fill="#FFD700" opacity="0.8"/>
+        <path class="sparkle-4" d="M50 85 L51 83 L52 85 L54 86 L52 87 L51 89 L50 87 L48 86 Z" fill="#FFD700" opacity="0.7"/>
+    </g>
+</svg>

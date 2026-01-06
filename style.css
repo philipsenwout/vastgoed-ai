@@ -1,0 +1,310 @@
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap');
+
+/* --- General Body & Typography --- */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Nunito', sans-serif;
+    background-color: #F7F7F7;
+    color: #444;
+    line-height: 1.6;
+}
+
+main {
+    flex-grow: 1; /* This pushes the footer down */
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+    color: #333;
+}
+
+/* --- Navigation --- */
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 2px solid #E5E5E5;
+    padding: 0.5rem 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #4A90E2; /* Primary Blue */
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-brand img {
+    height: 30px;
+}
+
+.nav-link {
+    font-weight: 700;
+    color: #777;
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-link:hover {
+    color: #333;
+    background-color: #EFEFEF;
+}
+
+.nav-link.active {
+    color: #4A90E2;
+    background-color: #E8F0FE;
+}
+
+.navbar-toggler {
+    border: none;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* --- Buttons --- */
+.btn {
+    border-radius: 12px;
+    font-weight: 700;
+    padding: 12px 24px;
+    text-transform: uppercase;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.btn-primary {
+    background-color: #58cc02; /* Duolingo Green */
+    border-color: #58cc02;
+    color: #fff;
+    box-shadow: 0 4px 0 #4AA502;
+}
+
+.btn-primary:hover {
+    background-color: #62E002;
+    border-color: #62E002;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #4AA502;
+}
+
+.btn-secondary {
+    background-color: #EFEFEF;
+    border-color: #E5E5E5;
+    color: #777;
+    box-shadow: 0 4px 0 #D0D0D0;
+}
+.btn-secondary:hover {
+    background-color: #F5F5F5;
+    border-color: #E0E0E0;
+    color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #D0D0D0;
+}
+
+
+/* --- Hero Section --- */
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: #FFFFFF;
+}
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+
+/* --- Feature Grid --- */
+.feature-grid-container {
+    padding: 3rem 1rem;
+}
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+}
+.feature-card {
+    background-color: #fff;
+    border: 2px solid #E5E5E5;
+    border-radius: 16px;
+    padding: 2rem;
+    text-align: center;
+}
+.feature-card h3 {
+    margin-top: 1rem;
+}
+.feature-card img {
+    max-width: 150px;
+    height: 150px;
+    margin: 0 auto;
+}
+
+/* --- General On-Scroll Animations --- */
+.hidden-anim {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.show-anim {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- SVG Specific Animations --- */
+
+/* Rocket Animation */
+.rocket-flame {
+    transform-origin: 50% 100%;
+    transform: scaleY(0);
+    transition: transform 0.4s 0.5s ease-out; /* Delay the flame ignition */
+}
+.animate-svg .rocket-flame {
+    transform: scaleY(1);
+    animation: flicker 1.5s infinite alternate ease-in-out;
+}
+@keyframes flicker {
+    from { transform: scaleY(1) rotate(-2deg); opacity: 1; }
+    to   { transform: scaleY(1.3) rotate(2deg); opacity: 0.8; }
+}
+
+/* Magic Text Animation */
+.sparkle-group {
+    opacity: 0;
+    transition: opacity 0.5s 0.5s;
+}
+.animate-svg .sparkle-group {
+    opacity: 1;
+}
+.animate-svg .sparkle-1 { animation: sparkle-anim 2s infinite 0s; }
+.animate-svg .sparkle-2 { animation: sparkle-anim 2s infinite 0.3s; }
+.animate-svg .sparkle-3 { animation: sparkle-anim 2s infinite 0.6s; }
+.animate-svg .sparkle-4 { animation: sparkle-anim 2s infinite 0.9s; }
+
+@keyframes sparkle-anim {
+    0%, 100% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1); opacity: 1; }
+}
+
+/* House Animation */
+.house-door {
+    transform-origin: 55px 75px; /* left hinge of the door */
+    transition: transform 0.5s 0.5s ease-in-out;
+}
+.animate-svg .house-door {
+    transform: rotate(15deg);
+}
+
+/* --- CTA Section --- */
+.cta-section {
+    background-color: #4A90E2;
+    color: #fff;
+    text-align: center;
+    padding: 3rem 1rem;
+    border-radius: 16px;
+    margin: 2rem auto;
+}
+.cta-section h2 {
+    color: #fff;
+    font-weight: 800;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #FFFFFF;
+    padding: 3rem 1rem;
+    margin-top: 2rem;
+    border-top: 2px solid #E5E5E5;
+    color: #777;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-column h5 {
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.footer-column p {
+    margin-bottom: 0;
+}
+
+.footer-links, .footer-contact {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li, .footer-contact li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a, .footer-contact a {
+    color: #777;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover, .footer-contact a:hover {
+    color: #4A90E2;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 2px solid #E5E5E5;
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #999;
+}
+
+
+/* --- ########## Responsive Styles ########## --- */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        margin-top: 1rem;
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 1rem;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+    .nav-link {
+        padding: 0.75rem 1rem;
+        margin: 0.25rem 0;
+    }
+    .hero {
+        padding: 3rem 1rem;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .feature-grid-container {
+        padding: 2rem 1rem;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}

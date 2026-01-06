@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="house-svg">
+  <!-- House Body -->
+  <path d="M50,5 L95,45 L85,45 L85,95 L15,95 L15,45 L5,45 Z" fill="#4A90E2" />
+  
+  <!-- Roof Shadow -->
+  <path d="M50,5 L95,45 L5,45 Z" fill="#2c5aa2" />
+
+  <!-- Window -->
+  <rect x="25" y="55" width="20" height="20" fill="#BFE1FF" rx="3"/>
+  
+  <!-- Door with class for animation -->
+  <g class="house-door">
+    <rect x="55" y="55" width="20" height="40" fill="#FFFFFF" rx="3"/>
+    <circle cx="60" cy="75" r="2" fill="#D0D0D0" />
+  </g>
+</svg>
